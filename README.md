@@ -14,7 +14,7 @@ Get the files from [Releases](https://github.com/masolutions-apps/breezecross-re
 | Ubuntu 22.04 or newer, 64-bit | `BreezeCross.deb` |
 | Other 64-bit Linux | `BreezeCross.AppImage` |
 
-1. Install [R](https://cran.r-project.org/) first. It isn't included.
+1. Install [R](https://cran.r-project.org/) first. It isn't included, but on Ubuntu the `.deb` brings it along.
 2. Install BreezeCross. If Windows says it protected your PC, choose **More info**, then **Run anyway**: the app isn't signed.
 3. Open the folder with your scripts and data.
 
