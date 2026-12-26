@@ -10,12 +10,12 @@ Get the files from [Releases](https://github.com/masolutions-apps/breezecross-re
 
 | System | File |
 |---|---|
-| Windows 10 and 11, 64-bit | `BreezeCross-Setup.exe` |
+| Windows 10 and 11, 64-bit | `BreezeCross-Setup.zip` |
 | Ubuntu 22.04 or newer, 64-bit | `BreezeCross.deb` |
 | Other 64-bit Linux | `BreezeCross.AppImage` |
 
 1. Install [R](https://cran.r-project.org/) first. It isn't included, but on Ubuntu the `.deb` brings it along.
-2. Install BreezeCross. If Windows says it protected your PC, choose **More info**, then **Run anyway**: the app isn't signed.
+2. Install BreezeCross. On Windows, open the `.zip` and run the setup program inside. If Windows says it protected your PC, choose **More info**, then **Run anyway**: the app isn't signed.
 3. Open the folder with your scripts and data.
 
 On Linux, install the `.deb` with `sudo apt install ./BreezeCross.deb`, or make the AppImage executable and open it.
