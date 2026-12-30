@@ -6,7 +6,7 @@ A calm place to write R on Windows and Linux, in English and Romanian. There is 
 
 ## Download
 
-Get the files from [Releases](https://github.com/masolutions-apps/breezecross-releases/releases).
+Get the files from [Releases](https://github.com/masolutions-apps/cryogen-windows-linux/releases).
 
 | System | File |
 |---|---|
